@@ -49,7 +49,8 @@
           "alt": "GTA 6 environment render 05",
           "label": "Render 05"
         }
-      ]
+      ],
+      "thumbnail": "assets/projects/thumbnail/GTA%20VI-Inspired%20Environment%20thubnail.png"
     },
     {
       "id": "gameplay-prototype",
@@ -164,7 +165,8 @@
           "label": "Render 04"
         }
       ],
-      "video": "assets/projects/DARK%20FOREST.mp4"
+      "video": "assets/projects/DARK%20FOREST.mp4",
+      "thumbnail": "assets/projects/thumbnail/Forest%20Environment%20%E2%80%94%20Daythumbnail.png"
     },
     {
       "id": "project-3",
@@ -194,7 +196,8 @@
           "alt": "Rain & Night Study — render slot 04",
           "label": "Render 04"
         }
-      ]
+      ],
+      "thumbnail": "assets/projects/thumbnail/Rainy%20Night%20Environment%20thumbnail.png"
     },
     {
       "id": "project-6",
