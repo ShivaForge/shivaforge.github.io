@@ -214,36 +214,6 @@
       "thumbnail": "assets/projects/thumbnail/Rainy%20Night%20Environment%20thumbnail.png"
     },
     {
-      "id": "project-6",
-      "title": "Unreal VFX",
-      "category": "Real-Time / Unreal",
-      "description": "Development experiments exploring real-time environments, effects and interactive workflows.",
-      "layout": "small",
-      "video": "assets/projects/unreal-vfx/film.mp4",
-      "images": [
-        {
-          "src": "assets/projects/unreal-vfx/render-01.jpg",
-          "alt": "Real-Time Scene Tests",
-          "label": "Beauty shot"
-        },
-        {
-          "src": "assets/projects/unreal-vfx/render-02.png",
-          "alt": "Real-Time Scene Tests — render slot 02",
-          "label": "Render 02"
-        },
-        {
-          "src": "assets/projects/unreal-vfx/render-03.png",
-          "alt": "Real-Time Scene Tests — render slot 03",
-          "label": "Render 03"
-        },
-        {
-          "src": "assets/projects/unreal-vfx/render-04.png",
-          "alt": "Real-Time Scene Tests — render slot 04",
-          "label": "Render 04"
-        }
-      ]
-    },
-    {
       "id": "male-character-01",
       "title": "Male Character 01",
       "category": "Characters",
