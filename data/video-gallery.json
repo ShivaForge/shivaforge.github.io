@@ -48,7 +48,8 @@
           "src": "assets/projects/GTA%20VI%20Environment-compressed.mp4",
           "label": "Video"
         }
-      ]
+      ],
+      "poster": "assets/projects/thumbnail/GTA%20VI-Inspired%20Environment%20thubnail.png"
     },
     {
       "id": "gta-6",
@@ -72,7 +73,8 @@
           "src": "assets/projects/GTA6-compressed.mp4",
           "label": "Video"
         }
-      ]
+      ],
+      "poster": "assets/projects/thumbnail/GTA%20VI-Inspired%20Environment%20thubnail.png"
     },
     {
       "id": "game-logic-preview",
@@ -87,7 +89,7 @@
       "tools": [],
       "contribution": "To be confirmed — available notes do not identify the gameplay systems, code, or assets you implemented.",
       "details": "Add a short description of the mechanic or system demonstrated in this clip when you confirm what it shows.",
-      "poster": "assets/projects/gameplay/render-01.jpg",
+      "poster": "assets/projects/thumbnail/game%20logic%20preview%20thumbnail.png",
       "parts": [
         {
           "src": "assets/projects/Game%20Logic%20Preview.mp4",
@@ -112,7 +114,7 @@
       ],
       "contribution": "To be confirmed — the prototype is described as created in Unreal Engine, but your specific programming, UI, and asset responsibilities are not detailed.",
       "details": "The listed features come from the project description you supplied. The exact division of scripting, interface, and asset work remains to be confirmed.",
-      "poster": "assets/projects/gameplay/render-01.jpg",
+      "poster": "assets/projects/thumbnail/target%20hit%20system%20thumbnail.png",
       "parts": [
         {
           "src": "assets/projects/TARGET%20HIT%20SYSTEM-compressed.mp4",
@@ -181,7 +183,7 @@
       "tools": [],
       "contribution": "To be confirmed — the repository does not specify which scene assets or production tasks you handled.",
       "details": "This daytime film is kept separate from the Dark Forest nighttime film.",
-      "poster": "assets/projects/environment/forest/render-01.jpg",
+      "poster": "assets/projects/thumbnail/Forest%20Environment%20%E2%80%94%20Daythumbnail.png",
       "parts": [
         {
           "src": "assets/projects/DARK%20FOREST.mp4",
@@ -204,7 +206,7 @@
       "tools": [],
       "contribution": "To be confirmed — the supplied project notes do not specify which scene assets or production tasks you handled.",
       "details": "This separate Rainy Night film uses the uploaded rainy night video file.",
-      "poster": "assets/projects/environment/rain-night/render-01.jpg",
+      "poster": "assets/projects/thumbnail/Rainy%20Night%20Environment%20thumbnail.png",
       "parts": [
         {
           "src": "assets/projects/rainy%20night.mp4",
