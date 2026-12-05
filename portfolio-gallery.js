@@ -23,7 +23,9 @@ function renderProjects(data){
  data.projects.forEach((project,order)=>{
   const card=make('a','project '+project.layout+(order<2?' featured-project':''));card.href=galleryURL(project.id);card.dataset.projectId=project.id;card.dataset.category=project.category;card.setAttribute('aria-label','Open '+project.title+' gallery');
   const media=make('div','media project-preview-media'),stage=make('div','project-orbit-preview');stage.setAttribute('aria-hidden','true');media.append(stage);
-  const carousel=new OrbitCarousel(stage,{items:project.images.map((image,i)=>({...image,title:image.label||`Render ${i+1}`})),motion:ui.motionEnabled,interactive:false});
+  const previewItems=project.images.map((image,i)=>({...image,title:image.label||`Render ${i+1}`}));
+  if(project.thumbnail)previewItems.unshift({src:project.thumbnail,alt:project.title+' thumbnail',label:project.title+' thumbnail',title:project.title+' thumbnail'});
+  const carousel=new OrbitCarousel(stage,{items:previewItems,motion:ui.motionEnabled,interactive:false});
   const state={carousel,visible:false,hovered:false,focused:false,order,timer:null};previews.set(card,state);previewObserver.observe(card);
   card.addEventListener('click',event=>{if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||typeof document.getElementById('modal').showModal!=='function')return;event.preventDefault();overlay.open(project,card)});
   card.addEventListener('pointerenter',()=>{state.hovered=true;syncPreviews()});card.addEventListener('pointerleave',()=>{state.hovered=false;syncPreviews()});card.addEventListener('focusin',()=>{state.focused=true;syncPreviews()});card.addEventListener('focusout',()=>{state.focused=false;syncPreviews()});
