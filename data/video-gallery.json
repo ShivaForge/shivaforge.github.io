@@ -172,7 +172,7 @@
       "title": "Forest Environment — Day",
       "project": "Forest Environment — Day",
       "category": "Environment",
-      "description": "A separate daytime forest environment film, paired with its own image gallery.",
+      "description": "A daytime forest environment study paired with the Dark Forest film.",
       "focus": [
         "Daytime Environment",
         "Forest Composition",
@@ -184,31 +184,31 @@
       "poster": "assets/projects/environment/forest/render-01.jpg",
       "parts": [
         {
-          "src": "assets/projects/environment/forest/film.mp4",
-          "label": "Daytime environment film"
+          "src": "assets/projects/DARK%20FOREST.mp4",
+          "label": "Dark Forest film"
         }
       ]
     },
     {
       "id": "rain-night-study-film",
-      "title": "Dark Forest Environment — Night",
-      "project": "Dark Forest Environment — Night",
+      "title": "Rainy Night Environment",
+      "project": "Rainy Night Environment",
       "category": "Environment",
-      "description": "A nighttime forest environment study presented as a separate film, with its own dedicated image gallery.",
+      "description": "A separate rainy-night environment film, kept distinct from the Forest Environment — Day gallery.",
       "focus": [
-        "Nighttime Environment",
-        "Forest Atmosphere",
+        "Rainy Night Atmosphere",
+        "Forest Environment",
         "Lighting",
         "Visual Storytelling"
       ],
       "tools": [],
       "contribution": "To be confirmed — the supplied project notes do not specify which scene assets or production tasks you handled.",
-      "details": "The portfolio keeps this nighttime film separate from the daytime Forest Environment project.",
+      "details": "This separate Rainy Night film uses the uploaded rainy night video file.",
       "poster": "assets/projects/environment/rain-night/render-01.jpg",
       "parts": [
         {
-          "src": "assets/projects/DARK%20FOREST.mp4",
-          "label": "Project film"
+          "src": "assets/projects/rainy%20night.mp4",
+          "label": "Rainy night film"
         }
       ]
     },
