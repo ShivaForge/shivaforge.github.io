@@ -74,12 +74,12 @@ function renderVideo(project) {
 
   const metadata = make('div', 'video-card-meta');
   const focus = renderTagSection('Project Focus', project.focus, 'Project focus has not been documented yet.');
-  focus.classList.add('video-card-meta-section--focus');
-  metadata.append(
-    focus,
+  const support = make('div', 'video-card-meta-support');
+  support.append(
     renderTagSection('Tools Used', project.tools, 'No tools are confirmed in the available project information.'),
     renderTextSection('My Contribution', project.contribution || 'Contribution details to be confirmed by Shiva.')
   );
+  metadata.append(focus, support);
   body.append(metadata);
 
   if (project.details) {
