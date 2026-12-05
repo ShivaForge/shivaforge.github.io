@@ -52,13 +52,12 @@
       ]
     },
     {
-      "id": "abandoned-station",
+      "id": "gameplay-prototype",
       "title": "Abandoned Station — Playable Environment",
       "category": "Environment",
-      "description": "A playable abandoned station game environment, presented with its station renders and a dedicated film.",
+      "description": "A playable first-person abandoned station environment. Its gallery now shows the four uploaded station renders and the separate environment and gameplay films.",
       "software": "Unreal Engine",
       "layout": "large",
-      "video": "assets/projects/ABANDONED%20STATION.mp4",
       "images": [
         {
           "src": "assets/projects/gameplay/abn_sta%20render%20%20%281%29.png",
@@ -79,6 +78,16 @@
           "src": "assets/projects/gameplay/abn_sta%20render%20%20%284%29.png",
           "alt": "Abandoned Station playable environment — render 04",
           "label": "Station render 04"
+        }
+      ],
+      "videos": [
+        {
+          "src": "assets/projects/ABANDONED%20STATION.mp4",
+          "title": "Abandoned Station — Environment Film"
+        },
+        {
+          "src": "assets/projects/gameplay/film.mp4",
+          "title": "Abandoned Station — Gameplay Capture"
         }
       ]
     },
@@ -156,37 +165,6 @@
         }
       ],
       "video": "assets/projects/environment/forest/film.mp4"
-    },
-    {
-      "id": "gameplay-prototype",
-      "title": "Unreal Gameplay Prototype",
-      "category": "Gameplay",
-      "description": "Real-time interaction and prototype testing inside Unreal Engine.",
-      "software": "Unreal Engine",
-      "layout": "half",
-      "video": "assets/projects/gameplay/film.mp4",
-      "images": [
-        {
-          "src": "assets/projects/gameplay/render-01.jpg",
-          "alt": "Unreal gameplay prototype screenshot",
-          "label": "Gameplay preview"
-        },
-        {
-          "src": "assets/projects/gameplay/render-02.png",
-          "alt": "Unreal Gameplay Prototype — render slot 02",
-          "label": "Render 02"
-        },
-        {
-          "src": "assets/projects/gameplay/render-03.png",
-          "alt": "Unreal Gameplay Prototype — render slot 03",
-          "label": "Render 03"
-        },
-        {
-          "src": "assets/projects/gameplay/render-04.png",
-          "alt": "Unreal Gameplay Prototype — render slot 04",
-          "label": "Render 04"
-        }
-      ]
     },
     {
       "id": "project-3",
