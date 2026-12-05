@@ -9,6 +9,28 @@ const make = (tag, className, text) => {
   return element;
 };
 
+function renderTagSection(label, values, emptyText = '') {
+  const section = make('section', 'video-card-meta-section');
+  section.append(make('h4', 'video-card-meta-label', label));
+
+  if (!values?.length) {
+    section.append(make('p', 'video-card-meta-copy', emptyText));
+    return section;
+  }
+
+  const list = make('ul', 'video-card-tags');
+  for (const value of values) list.append(make('li', '', value));
+  section.append(list);
+  return section;
+}
+
+function renderTextSection(label, value) {
+  const section = make('section', 'video-card-meta-section');
+  section.append(make('h4', 'video-card-meta-label', label));
+  section.append(make('p', 'video-card-meta-copy', value));
+  return section;
+}
+
 function renderVideo(project) {
   const card = make('article', 'video-card');
   card.dataset.category = project.category;
@@ -45,9 +67,28 @@ function renderVideo(project) {
   frame.append(player);
   const body = make('div', 'video-card-body');
   body.append(make('span', 'video-card-category', project.category));
+  if (project.project) body.append(make('p', 'video-card-project', project.project));
   body.append(make('h3', '', project.title));
   body.append(make('p', 'video-card-description', project.description));
   body.append(progress);
+
+  const metadata = make('div', 'video-card-meta');
+  const focus = renderTagSection('Project Focus', project.focus, 'Project focus has not been documented yet.');
+  focus.classList.add('video-card-meta-section--focus');
+  metadata.append(
+    focus,
+    renderTagSection('Tools Used', project.tools, 'No tools are confirmed in the available project information.'),
+    renderTextSection('My Contribution', project.contribution || 'Contribution details to be confirmed by Shiva.')
+  );
+  body.append(metadata);
+
+  if (project.details) {
+    const disclosure = make('details', 'video-card-disclosure');
+    disclosure.append(make('summary', '', 'View Project Details'));
+    disclosure.append(make('p', '', project.details));
+    body.append(disclosure);
+  }
+
   card.append(frame, body);
   return card;
 }

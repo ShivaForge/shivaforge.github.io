@@ -4,26 +4,41 @@
     {
       "id": "abandoned-station",
       "title": "Abandoned Station",
+      "project": "Abandoned Station — Playable Environment",
       "category": "Environment",
-      "description": "Abandoned station environment video.",
+      "description": "An atmospheric abandoned station presented as a playable first-person area. The project highlights industrial environmental storytelling, lighting, and real-time level presentation.",
+      "focus": ["Environment Design", "Level Presentation", "Lighting", "Playable Environments"],
+      "tools": ["Unreal Engine"],
+      "contribution": "To be confirmed — the supplied notes identify a playable environment but do not specify which environment assets or level tasks you handled.",
+      "details": "The available project description identifies a first-person playable area and its environment-art focus. It does not specify which individual assets or level tasks you handled.",
       "parts": [
         { "src": "assets/projects/ABANDONED%20STATION.mp4", "label": "Video" }
       ]
     },
     {
       "id": "gta-vi-environment",
-      "title": "GTA VI Environment",
+      "title": "GTA VI-Inspired Environment — Film",
+      "project": "Independent GTA VI-Inspired Environment Recreation",
       "category": "Environment",
-      "description": "GTA VI environment video.",
+      "description": "An independent personal 3D environment recreation inspired by GTA VI’s atmosphere and visual style. It presents tropical vegetation, environmental composition, lighting, and cinematic camera work; it is not official Rockstar Games footage.",
+      "focus": ["Environment Art", "World Building", "Lighting", "Real-Time Rendering"],
+      "tools": ["Unreal Engine 5"],
+      "contribution": "To be confirmed — this is identified as your independent personal project, but specific asset creation and production tasks are not detailed.",
+      "details": "The project is a fan-inspired portfolio recreation. It is not affiliated with or footage from Rockstar Games.",
       "parts": [
         { "src": "assets/projects/GTA%20VI%20Environment-compressed.mp4", "label": "Video" }
       ]
     },
     {
       "id": "gta-6",
-      "title": "GTA 6",
+      "title": "GTA VI-Inspired Environment — Clip",
+      "project": "Independent GTA VI-Inspired Environment Recreation",
       "category": "Environment",
-      "description": "GTA 6 video.",
+      "description": "A separate clip from the independent GTA VI-inspired environment recreation. The project explores tropical scene composition, lighting, and real-time presentation; it is not official Rockstar Games footage.",
+      "focus": ["Environment Art", "World Building", "Lighting", "Real-Time Rendering"],
+      "tools": ["Unreal Engine 5"],
+      "contribution": "To be confirmed — this is identified as your independent personal project, but specific asset creation and production tasks are not detailed.",
+      "details": "This remains a separate player and video file in the gallery. The GTA VI reference describes the project inspiration, not an official game capture.",
       "parts": [
         { "src": "assets/projects/GTA6-compressed.mp4", "label": "Video" }
       ]
@@ -31,8 +46,13 @@
     {
       "id": "game-logic-preview",
       "title": "Game Logic Preview",
+      "project": "Gameplay Development — Logic Preview",
       "category": "Gameplay",
-      "description": "Game logic preview video.",
+      "description": "The repository contains a clip titled Game Logic Preview, but the current project notes do not describe the mechanics or systems shown. The card identifies it clearly as a gameplay-development preview.",
+      "focus": ["Gameplay Development", "Logic Preview"],
+      "tools": [],
+      "contribution": "To be confirmed — available notes do not identify the gameplay systems, code, or assets you implemented.",
+      "details": "Add a short description of the mechanic or system demonstrated in this clip when you confirm what it shows.",
       "poster": "assets/projects/gameplay/render-01.jpg",
       "parts": [
         { "src": "assets/projects/Game%20Logic%20Preview.mp4", "label": "Video" }
@@ -41,8 +61,13 @@
     {
       "id": "target-hit-system",
       "title": "Target Hit System",
+      "project": "Target Hit System — Gameplay Prototype",
       "category": "Gameplay",
-      "description": "Target hit system video.",
+      "description": "A first-person target-shooting prototype with interactive targets, hit detection, scoring, and a timer interface. The supplied project description identifies this as an Unreal Engine gameplay-development study.",
+      "focus": ["Gameplay Logic", "Target Detection", "Scoring System", "User Interface"],
+      "tools": ["Unreal Engine"],
+      "contribution": "To be confirmed — the prototype is described as created in Unreal Engine, but your specific programming, UI, and asset responsibilities are not detailed.",
+      "details": "The listed features come from the project description you supplied. The exact division of scripting, interface, and asset work remains to be confirmed.",
       "poster": "assets/projects/gameplay/render-01.jpg",
       "parts": [
         { "src": "assets/projects/TARGET%20HIT%20SYSTEM-compressed.mp4", "label": "Video" }
@@ -51,8 +76,13 @@
     {
       "id": "mocha-wood-film",
       "title": "Mocha Wood",
+      "project": "Mocha Wood Product Visualization",
       "category": "Product Visualization",
-      "description": "Mocha Wood product film. It also appears at the end of the Mocha Wood project gallery.",
+      "description": "A product visualization presented through seven gallery renders and a separate product film. Existing project notes describe a focus on material work, lighting, composition, and motion.",
+      "focus": ["Product Visualization", "Material Work", "Lighting", "Composition", "Motion"],
+      "tools": [],
+      "contribution": "To be confirmed — the repository documents seven renders and the product film, but not your individual modeling, material, or lighting responsibilities.",
+      "details": "This film remains a separate player in the homepage gallery and also follows the images in the Mocha Wood project gallery.",
       "poster": "assets/projects/mocha-wood/render-01.jpeg",
       "parts": [
         { "src": "assets/projects/mocha%20wood.mp4", "label": "Product film" }
@@ -61,8 +91,13 @@
     {
       "id": "semi-realistic-anime-environment",
       "title": "Semi-Realistic Anime Environment",
+      "project": "Semi-Realistic Anime Environment",
       "category": "Environment",
-      "description": "Semi-realistic anime environment video.",
+      "description": "A stylized environment project exploring anime-inspired aesthetics, natural scenery, materials, and cinematic lighting. The available notes do not provide a more detailed production breakdown.",
+      "focus": ["Stylized Environment Art", "Anime-Inspired Aesthetics", "Natural Scenery", "Materials", "Cinematic Lighting"],
+      "tools": [],
+      "contribution": "To be confirmed — the available project notes do not specify which environment assets or production tasks you handled.",
+      "details": "This summary uses the project scope you provided. No software or individual production tasks are listed because those details have not been confirmed.",
       "parts": [
         { "src": "assets/projects/semi%20realistic%20anime%20environment.mp4", "label": "Video" }
       ]
@@ -70,8 +105,13 @@
     {
       "id": "alcatraz-escape-film",
       "title": "The Alcatraz Escape",
+      "project": "The Alcatraz Escape",
       "category": "Cinematic",
-      "description": "Project film for The Alcatraz Escape.",
+      "description": "An atmospheric environment project using camera, lighting, and cinematic sequencing for its storytelling. The repository includes a dedicated project film and a separate image gallery.",
+      "focus": ["Environment Storytelling", "Camera", "Lighting", "Cinematic Sequencing"],
+      "tools": [],
+      "contribution": "To be confirmed — the available project notes describe the presentation but do not specify which environment, camera, or lighting tasks you handled.",
+      "details": "The repository confirms a dedicated Alcatraz gallery and project film. The specific software and production breakdown are not recorded.",
       "poster": "assets/projects/environment/alcatraz/render-01.jpg",
       "parts": [
         { "src": "assets/projects/environment/alcatraz/film.mp4", "label": "Project film" }
@@ -80,8 +120,13 @@
     {
       "id": "rain-night-study-film",
       "title": "Rain & Night Study",
+      "project": "Rain & Night Study",
       "category": "Environment",
-      "description": "Project film for Rain & Night Study.",
+      "description": "A cinematic environment study focused on nighttime atmosphere, vegetation, fog, lighting, and visual storytelling. The video is presented as part of the Rain & Night Study gallery.",
+      "focus": ["Night Atmosphere", "Vegetation", "Fog", "Lighting", "Visual Storytelling"],
+      "tools": [],
+      "contribution": "To be confirmed — the supplied project notes do not specify which scene assets or production tasks you handled.",
+      "details": "The project description is based on the environment-study summary you supplied. The repository does not specify software or a personal contribution breakdown.",
       "poster": "assets/projects/environment/rain-night/render-01.jpg",
       "parts": [
         { "src": "assets/projects/DARK%20FOREST.mp4", "label": "Project film" }
@@ -90,8 +135,13 @@
     {
       "id": "unreal-gameplay-film",
       "title": "Unreal Gameplay Prototype",
+      "project": "Unreal Gameplay Prototype",
       "category": "Gameplay",
-      "description": "Project film for the Unreal Gameplay Prototype.",
+      "description": "A real-time interaction and prototype-testing project presented with a dedicated film and image gallery. The repository identifies Unreal Engine as the software used for this project.",
+      "focus": ["Real-Time Interaction", "Prototype Testing", "Gameplay Presentation"],
+      "tools": ["Unreal Engine"],
+      "contribution": "To be confirmed — the project notes describe the prototype but do not identify which gameplay systems, code, or assets you personally implemented.",
+      "details": "The portfolio describes this as a real-time interaction and prototype-testing project. More specific mechanics are not documented in the repository.",
       "poster": "assets/projects/gameplay/render-01.jpg",
       "parts": [
         { "src": "assets/projects/gameplay/film.mp4", "label": "Project film" }
@@ -100,8 +150,13 @@
     {
       "id": "unreal-vfx-film",
       "title": "Unreal VFX",
+      "project": "Unreal VFX",
       "category": "Real-Time / Unreal",
-      "description": "Project film for the Unreal VFX project.",
+      "description": "Development experiments exploring real-time environments, effects, and interactive workflows. The repository pairs the project film with a dedicated Unreal VFX gallery.",
+      "focus": ["Real-Time Effects", "Environment Experiments", "Interactive Workflows"],
+      "tools": ["Unreal Engine"],
+      "contribution": "To be confirmed — the repository describes the project scope but does not specify which effects, environments, or technical tasks you personally created.",
+      "details": "The summary follows the existing project description and gallery category. Specific effects and implementation details are not listed in the repository.",
       "poster": "assets/projects/unreal-vfx/render-01.jpg",
       "parts": [
         { "src": "assets/projects/unreal-vfx/film.mp4", "label": "Project film" }
