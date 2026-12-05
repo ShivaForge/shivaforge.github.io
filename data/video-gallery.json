@@ -214,21 +214,21 @@
     },
     {
       "id": "unreal-gameplay-film",
-      "title": "Unreal Gameplay Prototype",
-      "project": "Unreal Gameplay Prototype",
-      "category": "Gameplay",
-      "description": "A real-time interaction and prototype-testing project presented with a dedicated film and image gallery. The repository identifies Unreal Engine as the software used for this project.",
+      "title": "Abandoned Station — Gameplay Capture",
+      "project": "Abandoned Station — Playable Environment",
+      "category": "Environment",
+      "description": "A separate playable gameplay capture from the Abandoned Station environment.",
       "focus": [
-        "Real-Time Interaction",
-        "Prototype Testing",
-        "Gameplay Presentation"
+        "Playable Environment",
+        "First-Person Gameplay",
+        "Level Presentation"
       ],
       "tools": [
         "Unreal Engine"
       ],
       "contribution": "To be confirmed — the project notes describe the prototype but do not identify which gameplay systems, code, or assets you personally implemented.",
-      "details": "The portfolio describes this as a real-time interaction and prototype-testing project. More specific mechanics are not documented in the repository.",
-      "poster": "assets/projects/gameplay/render-01.jpg",
+      "details": "This gameplay capture remains a separate video from the Abandoned Station environment film.",
+      "poster": "assets/projects/gameplay/abn_sta%20render%20%20%281%29.png",
       "parts": [
         {
           "src": "assets/projects/gameplay/film.mp4",
