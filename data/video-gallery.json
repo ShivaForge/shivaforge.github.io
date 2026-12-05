@@ -16,7 +16,7 @@
       "tools": [
         "Unreal Engine"
       ],
-      "contribution": "To be confirmed — the supplied notes identify a playable environment but do not specify which environment assets or level tasks you handled.",
+      "contribution": "Solo project: I handled the project and 3D scene setup myself, including the scene modeling. Foliage assets used in the scene were downloaded from Fab.",
       "details": "The available project description identifies a first-person playable area and its environment-art focus. It does not specify which individual assets or level tasks you handled.",
       "parts": [
         {
@@ -41,7 +41,7 @@
       "tools": [
         "Unreal Engine 5"
       ],
-      "contribution": "To be confirmed — this is identified as your independent personal project, but specific asset creation and production tasks are not detailed.",
+      "contribution": "Solo project: I handled the project and 3D scene setup myself, including the scene modeling. Foliage assets used in the scene were downloaded from Fab.",
       "details": "The project is a fan-inspired portfolio recreation. It is not affiliated with or footage from Rockstar Games.",
       "parts": [
         {
@@ -66,7 +66,7 @@
       "tools": [
         "Unreal Engine 5"
       ],
-      "contribution": "To be confirmed — this is identified as your independent personal project, but specific asset creation and production tasks are not detailed.",
+      "contribution": "Solo project: I handled the project and 3D scene setup myself, including the scene modeling. Foliage assets used in the scene were downloaded from Fab.",
       "details": "This remains a separate player and video file in the gallery. The GTA VI reference describes the project inspiration, not an official game capture.",
       "parts": [
         {
@@ -87,7 +87,7 @@
         "Logic Preview"
       ],
       "tools": [],
-      "contribution": "To be confirmed — available notes do not identify the gameplay systems, code, or assets you implemented.",
+      "contribution": "Solo project: I handled the project and 3D scene setup myself, including the scene modeling. Foliage assets used in the scene were downloaded from Fab.",
       "details": "Add a short description of the mechanic or system demonstrated in this clip when you confirm what it shows.",
       "poster": "assets/projects/thumbnail/game%20logic%20preview%20thumbnail.png",
       "parts": [
@@ -112,7 +112,7 @@
       "tools": [
         "Unreal Engine"
       ],
-      "contribution": "To be confirmed — the prototype is described as created in Unreal Engine, but your specific programming, UI, and asset responsibilities are not detailed.",
+      "contribution": "Solo project: I handled the project and 3D scene setup myself, including the scene modeling. Foliage assets used in the scene were downloaded from Fab.",
       "details": "The listed features come from the project description you supplied. The exact division of scripting, interface, and asset work remains to be confirmed.",
       "poster": "assets/projects/thumbnail/target%20hit%20system%20thumbnail.png",
       "parts": [
@@ -136,7 +136,7 @@
         "Motion"
       ],
       "tools": [],
-      "contribution": "To be confirmed — the repository documents seven renders and the product film, but not your individual modeling, material, or lighting responsibilities.",
+      "contribution": "Solo project: I handled the project and 3D scene setup myself, including the scene modeling. Foliage assets used in the scene were downloaded from Fab.",
       "details": "This film remains a separate player in the homepage gallery and also follows the images in the Mocha Wood project gallery.",
       "poster": "assets/projects/mocha-wood/render-01.jpeg",
       "parts": [
@@ -160,7 +160,7 @@
         "Cinematic Lighting"
       ],
       "tools": [],
-      "contribution": "To be confirmed — the available project notes do not specify which environment assets or production tasks you handled.",
+      "contribution": "Solo project: I handled the project and 3D scene setup myself, including the scene modeling. Foliage assets used in the scene were downloaded from Fab.",
       "details": "This summary uses the project scope you provided. No software or individual production tasks are listed because those details have not been confirmed.",
       "parts": [
         {
@@ -181,7 +181,7 @@
         "Environment Art"
       ],
       "tools": [],
-      "contribution": "To be confirmed — the repository does not specify which scene assets or production tasks you handled.",
+      "contribution": "Solo project: I handled the project and 3D scene setup myself, including the scene modeling. Foliage assets used in the scene were downloaded from Fab.",
       "details": "This daytime film is kept separate from the Dark Forest nighttime film.",
       "poster": "assets/projects/thumbnail/Forest%20Environment%20%E2%80%94%20Daythumbnail.png",
       "parts": [
@@ -204,7 +204,7 @@
         "Visual Storytelling"
       ],
       "tools": [],
-      "contribution": "To be confirmed — the supplied project notes do not specify which scene assets or production tasks you handled.",
+      "contribution": "Solo project: I handled the project and 3D scene setup myself, including the scene modeling. Foliage assets used in the scene were downloaded from Fab.",
       "details": "This is the separate Rainy Night film; its companion photo gallery includes both daytime and nighttime environment renders.",
       "poster": "assets/projects/thumbnail/Rainy%20Night%20Environment%20thumbnail.png",
       "parts": [
@@ -228,7 +228,7 @@
       "tools": [
         "Unreal Engine"
       ],
-      "contribution": "To be confirmed — the project notes describe the prototype but do not identify which gameplay systems, code, or assets you personally implemented.",
+      "contribution": "Solo project: I handled the project and 3D scene setup myself, including the scene modeling. Foliage assets used in the scene were downloaded from Fab.",
       "details": "This gameplay capture remains a separate video from the Abandoned Station environment film.",
       "poster": "assets/projects/gameplay/abn_sta%20render%20%20%281%29.png",
       "parts": [
@@ -252,7 +252,7 @@
       "tools": [
         "Unreal Engine"
       ],
-      "contribution": "To be confirmed — the repository describes the project scope but does not specify which effects, environments, or technical tasks you personally created.",
+      "contribution": "Solo project: I handled the project and 3D scene setup myself, including the scene modeling. Foliage assets used in the scene were downloaded from Fab.",
       "details": "Specific effects and implementation details are not listed in the available project information.",
       "poster": "assets/projects/unreal-vfx/render-01.jpg",
       "parts": [
