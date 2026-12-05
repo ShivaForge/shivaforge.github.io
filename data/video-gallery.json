@@ -196,7 +196,7 @@
       "title": "Rainy Night Environment",
       "project": "Rainy Night Environment",
       "category": "Environment",
-      "description": "A separate rainy-night environment film, kept distinct from the Forest Environment — Day gallery.",
+      "description": "A separate Rainy Night environment film shown alongside the Forest Environment — Day & Night photo gallery.",
       "focus": [
         "Rainy Night Atmosphere",
         "Forest Environment",
@@ -205,7 +205,7 @@
       ],
       "tools": [],
       "contribution": "To be confirmed — the supplied project notes do not specify which scene assets or production tasks you handled.",
-      "details": "This separate Rainy Night film uses the uploaded rainy night video file.",
+      "details": "This is the separate Rainy Night film; its companion photo gallery includes both daytime and nighttime environment renders.",
       "poster": "assets/projects/thumbnail/Rainy%20Night%20Environment%20thumbnail.png",
       "parts": [
         {
@@ -243,7 +243,7 @@
       "title": "Unreal VFX",
       "project": "Unreal VFX",
       "category": "Real-Time / Unreal",
-      "description": "Development experiments exploring real-time environments, effects, and interactive workflows. The repository pairs the project film with a dedicated Unreal VFX gallery.",
+      "description": "A real-time Unreal VFX film presenting environment and effects experiments.",
       "focus": [
         "Real-Time Effects",
         "Environment Experiments",
@@ -253,7 +253,7 @@
         "Unreal Engine"
       ],
       "contribution": "To be confirmed — the repository describes the project scope but does not specify which effects, environments, or technical tasks you personally created.",
-      "details": "The summary follows the existing project description and gallery category. Specific effects and implementation details are not listed in the repository.",
+      "details": "Specific effects and implementation details are not listed in the available project information.",
       "poster": "assets/projects/unreal-vfx/render-01.jpg",
       "parts": [
         {
