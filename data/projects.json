@@ -164,15 +164,15 @@
           "label": "Render 04"
         }
       ],
-      "video": "assets/projects/environment/forest/film.mp4"
+      "video": "assets/projects/DARK%20FOREST.mp4"
     },
     {
       "id": "project-3",
-      "title": "Dark Forest Environment — Night",
+      "title": "Rainy Night Environment",
       "category": "Environment",
-      "description": "A nighttime forest environment study presented through its own film and image gallery.",
+      "description": "A separate rainy nighttime forest environment study presented with its own dedicated film and image gallery.",
       "layout": "half",
-      "video": "assets/projects/environment/rain-night/film.mp4",
+      "video": "assets/projects/rainy%20night.mp4",
       "images": [
         {
           "src": "assets/projects/environment/rain-night/render-01.jpg",
