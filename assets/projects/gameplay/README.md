@@ -1,9 +1,18 @@
-# Unreal Gameplay Prototype and Abandoned Station images
+# Abandoned Station — Playable Environment
 
-The `render-01.jpg`–`render-04.png` slots belong to the Unreal Gameplay Prototype gallery:
+This gallery uses the uploaded station renders and both separate project videos:
 https://shivaforge.github.io/gallery.html?project=gameplay-prototype
 
-The uploaded `abn_sta render  (1).png`–`abn_sta render  (4).png` images belong to the separate Abandoned Station — Playable Environment gallery. They are displayed there alongside its video:
-https://shivaforge.github.io/gallery.html?project=abandoned-station
+## Gallery images
 
-Keep each image in its own gallery assignment. Do not rename or replace media files unless you intend to update the corresponding entry in `data/projects.json`.
+- `abn_sta render  (1).png` — Station render 01
+- `abn_sta render  (2).png` — Station render 02
+- `abn_sta render  (3).png` — Station render 03
+- `abn_sta render  (4).png` — Station render 04
+
+## Videos
+
+- `../ABANDONED STATION.mp4` — Abandoned Station environment film
+- `film.mp4` — Abandoned Station gameplay capture
+
+The original `render-01.jpg`–`render-04.png` files are retained in this folder but are not used for this gallery. Keep the uploaded images and both videos in their current locations and update `data/projects.json` if their paths change.
