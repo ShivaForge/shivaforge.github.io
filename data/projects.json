@@ -139,9 +139,9 @@
     },
     {
       "id": "project-4",
-      "title": "Forest Environment — Day",
+      "title": "Semi-Realistic Anime Environment",
       "category": "Environment",
-      "description": "A daytime forest environment study presented through its own film and image gallery.",
+      "description": "A stylized environment project exploring anime-inspired aesthetics, natural scenery, materials, and cinematic lighting.",
       "layout": "half",
       "images": [
         {
@@ -160,13 +160,13 @@
           "label": "Forest Light 02"
         }
       ],
-      "video": "assets/projects/DARK%20FOREST.mp4"
+      "video": "assets/projects/semi%20realistic%20anime%20environment.mp4"
     },
     {
       "id": "project-3",
-      "title": "Rainy Night Environment",
+      "title": "Forest Environment — Day & Night",
       "category": "Environment",
-      "description": "A separate rainy nighttime forest environment study presented with its own dedicated film and image gallery.",
+      "description": "A forest environment gallery showing both daytime and nighttime renders, paired with a separate Rainy Night film.",
       "layout": "half",
       "video": "assets/projects/rainy%20night.mp4",
       "images": [
