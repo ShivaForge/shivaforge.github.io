@@ -146,23 +146,18 @@
       "images": [
         {
           "src": "assets/projects/environment/forest/render-01.jpg",
-          "alt": "Forest Light Study",
-          "label": "Beauty shot"
+          "alt": "Forest Environment — Day, established render",
+          "label": "Forest render"
         },
         {
-          "src": "assets/projects/environment/forest/render-02.png",
-          "alt": "Forest Light Study — render slot 02",
-          "label": "Render 02"
+          "src": "assets/projects/environment/forest/forestlight%20%281%29.png",
+          "alt": "Forest Environment — Day, uploaded Forest Light image 1",
+          "label": "Forest Light 01"
         },
         {
-          "src": "assets/projects/environment/forest/render-03.png",
-          "alt": "Forest Light Study — render slot 03",
-          "label": "Render 03"
-        },
-        {
-          "src": "assets/projects/environment/forest/render-04.png",
-          "alt": "Forest Light Study — render slot 04",
-          "label": "Render 04"
+          "src": "assets/projects/environment/forest/forestlight%20%282%29.png",
+          "alt": "Forest Environment — Day, uploaded Forest Light image 2",
+          "label": "Forest Light 02"
         }
       ],
       "video": "assets/projects/DARK%20FOREST.mp4",
@@ -178,23 +173,43 @@
       "images": [
         {
           "src": "assets/projects/environment/rain-night/render-01.jpg",
-          "alt": "Rain & Night Study",
-          "label": "Beauty shot"
+          "alt": "Rainy Night Environment, established render",
+          "label": "Rainy night render"
         },
         {
-          "src": "assets/projects/environment/rain-night/render-02.png",
-          "alt": "Rain & Night Study — render slot 02",
-          "label": "Render 02"
+          "src": "assets/projects/environment/rain-night/R_N_E_RENDER%20%281%29.png",
+          "alt": "Rainy Night Environment, uploaded render 01",
+          "label": "Rainy night render 01"
         },
         {
-          "src": "assets/projects/environment/rain-night/render-03.png",
-          "alt": "Rain & Night Study — render slot 03",
-          "label": "Render 03"
+          "src": "assets/projects/environment/rain-night/R_N_E_RENDER%20%282%29.png",
+          "alt": "Rainy Night Environment, uploaded render 02",
+          "label": "Rainy night render 02"
         },
         {
-          "src": "assets/projects/environment/rain-night/render-04.png",
-          "alt": "Rain & Night Study — render slot 04",
-          "label": "Render 04"
+          "src": "assets/projects/environment/rain-night/R_N_E_RENDER%20%283%29.png",
+          "alt": "Rainy Night Environment, uploaded render 03",
+          "label": "Rainy night render 03"
+        },
+        {
+          "src": "assets/projects/environment/rain-night/R_N_E_RENDER%20%284%29.png",
+          "alt": "Rainy Night Environment, uploaded render 04",
+          "label": "Rainy night render 04"
+        },
+        {
+          "src": "assets/projects/environment/rain-night/R_N_E_RENDER%20%285%29.png",
+          "alt": "Rainy Night Environment, uploaded render 05",
+          "label": "Rainy night render 05"
+        },
+        {
+          "src": "assets/projects/environment/rain-night/R_N_E_RENDER%20%286%29.png",
+          "alt": "Rainy Night Environment, uploaded render 06",
+          "label": "Rainy night render 06"
+        },
+        {
+          "src": "assets/projects/environment/rain-night/R_N_E_RENDER%20%287%29.png",
+          "alt": "Rainy Night Environment, uploaded render 07",
+          "label": "Rainy night render 07"
         }
       ],
       "thumbnail": "assets/projects/thumbnail/Rainy%20Night%20Environment%20thumbnail.png"
