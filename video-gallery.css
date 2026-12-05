@@ -15,7 +15,7 @@
 .video-card-progress{margin:12px 0 0;color:#d4e6a5;font-size:.7rem;letter-spacing:.04em;min-height:1.4em}
 .video-card-meta{display:flex;flex-direction:column;align-items:stretch;gap:14px;margin-top:16px;padding-top:14px;border-top:1px solid #ffffff18}
 .video-card-meta-support{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:14px 22px}
-.video-card-meta-section{min-width:0;align-self:start}
+.video-card-meta-section{min-width:0;align-self:start;padding:0;margin:0}
 .video-card-meta-label{margin:0 0 8px;color:#c6cbbd;font-size:.62rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
 .video-card-meta-copy{margin:0;color:#92988d;font-size:.75rem;line-height:1.6}
 .video-card-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
