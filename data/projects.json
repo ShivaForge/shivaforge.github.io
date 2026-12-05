@@ -9,16 +9,86 @@
       "layout": "large",
       "video": "assets/projects/GTA6-compressed.mp4",
       "videos": [
-        { "src": "assets/projects/GTA6-compressed.mp4", "title": "GTA 6" },
-        { "src": "assets/projects/GTA%20VI%20Environment-compressed.mp4", "title": "GTA VI Environment" }
+        {
+          "src": "assets/projects/GTA6-compressed.mp4",
+          "title": "GTA 6"
+        },
+        {
+          "src": "assets/projects/GTA%20VI%20Environment-compressed.mp4",
+          "title": "GTA VI Environment"
+        }
       ],
       "images": [
-        { "src": "assets/projects/gta-6/GTA6%20RENDER%20%282%29.png", "alt": "GTA 6 environment render 02", "label": "Environment overview" },
-        { "src": "assets/projects/gta-6/GTA6%20RENDER%20%284%29.png", "alt": "GTA 6 environment render 04", "label": "Render 04" },
-        { "src": "assets/projects/gta-6/GTA6%20RENDER%20%283%29.png", "alt": "GTA 6 environment render 03", "label": "Render 03" },
-        { "src": "assets/projects/gta-6/GTA6%20RENDER%20%281%29.png", "alt": "GTA 6 environment render 01", "label": "Render 01" },
-        { "src": "assets/projects/gta-6/GTA6%20RENDER%20%286%29.png", "alt": "GTA 6 environment render 06", "label": "Render 06" },
-        { "src": "assets/projects/gta-6/GTA6%20RENDER%20%285%29.png", "alt": "GTA 6 environment render 05", "label": "Render 05" }
+        {
+          "src": "assets/projects/gta-6/GTA6%20RENDER%20%282%29.png",
+          "alt": "GTA 6 environment render 02",
+          "label": "Environment overview"
+        },
+        {
+          "src": "assets/projects/gta-6/GTA6%20RENDER%20%284%29.png",
+          "alt": "GTA 6 environment render 04",
+          "label": "Render 04"
+        },
+        {
+          "src": "assets/projects/gta-6/GTA6%20RENDER%20%283%29.png",
+          "alt": "GTA 6 environment render 03",
+          "label": "Render 03"
+        },
+        {
+          "src": "assets/projects/gta-6/GTA6%20RENDER%20%281%29.png",
+          "alt": "GTA 6 environment render 01",
+          "label": "Render 01"
+        },
+        {
+          "src": "assets/projects/gta-6/GTA6%20RENDER%20%286%29.png",
+          "alt": "GTA 6 environment render 06",
+          "label": "Render 06"
+        },
+        {
+          "src": "assets/projects/gta-6/GTA6%20RENDER%20%285%29.png",
+          "alt": "GTA 6 environment render 05",
+          "label": "Render 05"
+        }
+      ]
+    },
+    {
+      "id": "gameplay-prototype",
+      "title": "Abandoned Station — Playable Environment",
+      "category": "Environment",
+      "description": "A playable first-person abandoned station environment. Its gallery now shows the four uploaded station renders and the separate environment and gameplay films.",
+      "software": "Unreal Engine",
+      "layout": "large",
+      "images": [
+        {
+          "src": "assets/projects/gameplay/abn_sta%20render%20%20%281%29.png",
+          "alt": "Abandoned Station playable environment — render 01",
+          "label": "Station render 01"
+        },
+        {
+          "src": "assets/projects/gameplay/abn_sta%20render%20%20%282%29.png",
+          "alt": "Abandoned Station playable environment — render 02",
+          "label": "Station render 02"
+        },
+        {
+          "src": "assets/projects/gameplay/abn_sta%20render%20%20%283%29.png",
+          "alt": "Abandoned Station playable environment — render 03",
+          "label": "Station render 03"
+        },
+        {
+          "src": "assets/projects/gameplay/abn_sta%20render%20%20%284%29.png",
+          "alt": "Abandoned Station playable environment — render 04",
+          "label": "Station render 04"
+        }
+      ],
+      "videos": [
+        {
+          "src": "assets/projects/ABANDONED%20STATION.mp4",
+          "title": "Abandoned Station — Environment Film"
+        },
+        {
+          "src": "assets/projects/gameplay/film.mp4",
+          "title": "Abandoned Station — Gameplay Capture"
+        }
       ]
     },
     {
@@ -68,9 +138,9 @@
     },
     {
       "id": "project-4",
-      "title": "Forest Light Study",
+      "title": "Forest Environment — Day",
       "category": "Environment",
-      "description": "Natural environment exploration with foliage framing, depth of field and cinematic movement.",
+      "description": "A daytime forest environment study presented through its own film and image gallery.",
       "layout": "half",
       "images": [
         {
@@ -93,74 +163,14 @@
           "alt": "Forest Light Study — render slot 04",
           "label": "Render 04"
         }
-      ]
-    },
-    {
-      "id": "gameplay-prototype",
-      "title": "Unreal Gameplay Prototype",
-      "category": "Gameplay",
-      "description": "Real-time interaction and prototype testing inside Unreal Engine.",
-      "software": "Unreal Engine",
-      "layout": "half",
-      "video": "assets/projects/gameplay/film.mp4",
-      "images": [
-        {
-          "src": "assets/projects/gameplay/render-01.jpg",
-          "alt": "Unreal gameplay prototype screenshot",
-          "label": "Gameplay preview"
-        },
-        {
-          "src": "assets/projects/gameplay/render-02.png",
-          "alt": "Unreal Gameplay Prototype — render slot 02",
-          "label": "Render 02"
-        },
-        {
-          "src": "assets/projects/gameplay/render-03.png",
-          "alt": "Unreal Gameplay Prototype — render slot 03",
-          "label": "Render 03"
-        },
-        {
-          "src": "assets/projects/gameplay/render-04.png",
-          "alt": "Unreal Gameplay Prototype — render slot 04",
-          "label": "Render 04"
-        }
-      ]
-    },
-    {
-      "id": "project-1",
-      "title": "The Alcatraz Escape",
-      "category": "Cinematic",
-      "description": "Atmospheric storytelling through environment, camera, lighting and cinematic sequencing.",
-      "layout": "large",
-      "video": "assets/projects/environment/alcatraz/film.mp4",
-      "images": [
-        {
-          "src": "assets/projects/environment/alcatraz/render-01.jpg",
-          "alt": "The Alcatraz Escape",
-          "label": "Beauty shot"
-        },
-        {
-          "src": "assets/projects/environment/alcatraz/render-02.png",
-          "alt": "The Alcatraz Escape — render slot 02",
-          "label": "Render 02"
-        },
-        {
-          "src": "assets/projects/environment/alcatraz/render-03.png",
-          "alt": "The Alcatraz Escape — render slot 03",
-          "label": "Render 03"
-        },
-        {
-          "src": "assets/projects/environment/alcatraz/render-04.png",
-          "alt": "The Alcatraz Escape — render slot 04",
-          "label": "Render 04"
-        }
-      ]
+      ],
+      "video": "assets/projects/environment/forest/film.mp4"
     },
     {
       "id": "project-3",
-      "title": "Rain & Night Study",
+      "title": "Dark Forest Environment — Night",
       "category": "Environment",
-      "description": "Dark atmospheric environment focused on mood, depth, foliage and lighting.",
+      "description": "A nighttime forest environment study presented through its own film and image gallery.",
       "layout": "half",
       "video": "assets/projects/environment/rain-night/film.mp4",
       "images": [
