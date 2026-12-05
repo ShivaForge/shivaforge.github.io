@@ -1,7 +1,7 @@
 # Mocha Wood — all current images and product film
 
 This folder feeds the Mocha Wood project gallery:
-https://shmishra9084-netizen.github.io/PORTFOLIO/mocha-wood/
+https://shivaforge.github.io/mocha-wood/
 
 ## Gallery order
 

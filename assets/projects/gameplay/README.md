@@ -1,7 +1,7 @@
 # Unreal Gameplay Prototype
 
 This folder feeds only this project's gallery:
-https://shmishra9084-netizen.github.io/PORTFOLIO/gallery.html?project=gameplay-prototype
+https://shivaforge.github.io/gallery.html?project=gameplay-prototype
 
 ## Replace the renders
 

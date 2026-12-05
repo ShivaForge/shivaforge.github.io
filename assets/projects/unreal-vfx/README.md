@@ -1,7 +1,7 @@
 # Unreal VFX
 
 This folder feeds only this project's gallery:
-https://shmishra9084-netizen.github.io/PORTFOLIO/gallery.html?project=project-6
+https://shivaforge.github.io/gallery.html?project=project-6
 
 ## Replace the renders
 

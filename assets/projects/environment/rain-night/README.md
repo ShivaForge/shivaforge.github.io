@@ -1,7 +1,7 @@
 # Rain & Night Study
 
 This folder feeds only this project's gallery:
-https://shmishra9084-netizen.github.io/PORTFOLIO/gallery.html?project=project-3
+https://shivaforge.github.io/gallery.html?project=project-3
 
 ## Replace the renders
 

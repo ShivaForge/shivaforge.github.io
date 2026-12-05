@@ -1,7 +1,7 @@
 # Male Character 01
 
 This gallery now contains your five uploaded character renders:
-https://shmishra9084-netizen.github.io/PORTFOLIO/gallery.html?project=male-character-01
+https://shivaforge.github.io/gallery.html?project=male-character-01
 
 ## Replace a render
 

@@ -2,7 +2,7 @@
 
 The GTA 6 project gallery is available at:
 
-https://shmishra9084-netizen.github.io/PORTFOLIO/gta-6/
+https://shivaforge.github.io/gta-6/
 
 All six uploaded PNG renders are registered in `data/projects.json` and displayed in this order:
 
